@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>IELTS Reading: The Constant Evolution of the Humble Tomato | Nguyễn Văn Thắng</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-body: #f0f4fa;
+            --text-primary: #1a2c3e;
+            --accent: #c96b3a;   /* warm tomato accent */
+            --accent-light: #fee7df;
+            --border-light: #e9edf2;
+            --quiz-bg: #ffffff;
+            --card-shadow: 0 8px 20px rgba(0,0,0,0.04);
+        }
+        body { font-family: 'Inter', sans-serif; background: #eef2f9; height: 100vh; overflow: hidden; font-size: 0.8rem; color: #1e2f3c; }
+        .dashboard { display: flex; height: 100%; width: 100%; }
+        .reading-section { width: 50%; background: #fff; overflow-y: auto; padding: 1.6rem 1.8rem; border-right: 1px solid var(--border-light); box-shadow: 2px 0 12px rgba(0,0,0,0.02); }
+        .quiz-section { width: 50%; background: #f8fafd; overflow-y: auto; padding: 1.6rem 1.5rem; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+        h1 { font-family: 'Merriweather', serif; font-size: 1.5rem; font-weight: 700; background: linear-gradient(135deg, #ac4e2c, #c96b3a); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 0.2rem; letter-spacing: -0.2px; }
+        .brand-link { display: inline-flex; align-items: center; gap: 8px; background: #f1f5f9; padding: 5px 14px; border-radius: 60px; font-weight: 500; font-size: 0.7rem; color: #ac4e2c; text-decoration: none; transition: 0.2s; margin-bottom: 1rem; }
+        .brand-group { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 0.3rem 0 0.8rem; }
+        .badge-passage { background: #eef2fa; padding: 5px 12px; border-radius: 60px; font-size: 0.65rem; font-weight: 500; color: #2c5a6e; }
+        p { font-family: 'Merriweather', serif; font-size: 0.75rem; line-height: 1.65; margin-bottom: 0.9rem; text-align: justify; }
+        .section-letter { font-weight: 800; font-family: 'Inter', sans-serif; color: var(--accent); background: #fee7df; display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.7rem; margin-right: 8px; }
+        .quiz-card { background: var(--quiz-bg); border-radius: 22px; margin-bottom: 24px; padding: 1.1rem 1.3rem; box-shadow: var(--card-shadow); border: 1px solid #eef2f8; }
+        .section-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.8rem; color: #ac4e2c; border-left: 4px solid var(--accent); padding-left: 10px; }
+        .matching-table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; font-size: 0.7rem; }
+        .matching-table th, .matching-table td { border: 1px solid #e2e9f0; padding: 8px 4px; text-align: center; vertical-align: middle; }
+        .matching-table th:first-child, .matching-table td:first-child { text-align: left; background: #fefaf0; font-weight: 600; }
+        .matching-table th { background: #f1f5f9; font-weight: 700; font-size: 0.7rem; }
+        .radio-cell input { width: 16px; height: 16px; cursor: pointer; accent-color: var(--accent); margin: 0; }
+        .people-match-item { display: flex; align-items: flex-start; margin-bottom: 14px; gap: 10px; flex-wrap: wrap; }
+        .people-statement { flex: 3; font-size: 0.75rem; background: #faf9fe; padding: 6px 12px; border-radius: 18px; line-height: 1.4; }
+        .people-select { width: 170px; padding: 6px 8px; border-radius: 40px; border: 1px solid #cbd5e1; background: white; font-size: 0.7rem; font-weight: 500; cursor: pointer; }
+        .completion-input { display: inline-block; width: 130px; margin: 0 5px; vertical-align: middle; }
+        .completion-input input { width: 100%; padding: 5px 8px; font-size: 0.7rem; border-radius: 40px; border: 1.5px solid #d0dae5; text-align: center; background: white; font-weight: 500; }
+        .btn-submit { background: var(--accent); color: white; border: none; padding: 10px 18px; border-radius: 44px; font-weight: 700; font-size: 0.75rem; cursor: pointer; width: 100%; transition: 0.2s; margin-top: 12px; box-shadow: 0 2px 6px rgba(201,107,58,0.3); }
+        .btn-submit:hover { background: #9b4623; transform: scale(0.98); }
+        .score-area { background: linear-gradient(105deg, #ac4e2c, #833a1f); border-radius: 40px; padding: 10px 18px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; color: white; font-weight: 600; font-size: 0.8rem; }
+        .reset-quiz { background: rgba(255,255,245,0.2); border: none; color: white; border-radius: 40px; padding: 5px 14px; cursor: pointer; font-size: 0.7rem; transition: 0.2s; }
+        .reset-quiz:hover { background: rgba(255,255,245,0.35); }
+        .explanation-box { background: #eef2f9; border-radius: 16px; padding: 10px 14px; font-size: 0.7rem; margin-top: 10px; border-left: 4px solid var(--accent); display: none; line-height: 1.45; }
+        .explanation-box.show { display: block; }
+        .word-detail { background: #fff2df; border-radius: 12px; padding: 5px 10px; margin-top: 6px; font-size: 0.65rem; }
+        hr { margin: 14px 0; border-color: #e2e9f0; }
+        .completion-sentence { margin-bottom: 12px; font-size: 0.73rem; line-height: 1.5; }
+        @media (max-width: 950px) { body { overflow: auto; height: auto; } .dashboard { flex-direction: column; } .reading-section, .quiz-section { width: 100%; height: auto; border-right: none; } }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <!-- LEFT: READING PASSAGE (clean, no highlights, no vocab table) -->
+    <div class="reading-section">
+        <div>
+            <h1><i class="fas fa-seedling"></i> The Constant Evolution of the Humble Tomato<br><span style="font-size:0.8rem; font-style:italic;">Heirlooms, genes & the future of flavour</span></h1>
+            <div class="brand-group">
+                <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fab fa-facebook"></i> Nguyễn Văn Thắng - Academic Reading</a>
+                <span class="badge-passage"><i class="fas fa-paragraph"></i> 6 paragraphs (A–F)</span>
+            </div>
+        </div>
+
+        <!-- PASSAGE TEXT - full content from The Constant Evolution of the Humble Tomato -->
+        <p><strong class="section-letter">A.</strong> Famous for their taste, color and organic appearance, heirloom tomatoes are favorites of gardeners and advocates of locally grown foods. The tomato enthusiast might conclude that, given the immense varieties, heirlooms must have a more diverse and superior set of genes than the tomatoes available in grocery stores, those ordinary hybrid varieties such as cherry and plum. However, their seeming diversity is only skin-deep: heirlooms are actually feeble and inbred – the defective product of breeding experiments that began hundreds of years ago, and exploded thanks to enthusiastic backyard gardeners. 'The irony of all this,' says Steven Tanksley, a geneticist at Cornell University, 'is all that diversity of heirlooms can be accounted for by a handful of genes. There're probably no more than 10 mutant genes that create the diversity of heirlooms you see.' But rather than simply proving that the myth about the heirloom's diversity is wrong, Tanksley's deconstruction of the tomato genome, along with work by others, is showing how a small berry-like fruit from the Andes became one of the world's top crops.</p>
+
+        <p><strong class="section-letter">B.</strong> The cultivated tomato is a member of the nightshade family that includes New World crops such as the potato, which spread around the globe after Christopher Columbus brought them back to Spain in the 15th century. But whereas scientists have uncovered a wealth of archaeological evidence on early farming practices in the New World, the record is blank when it comes to the tomato. The modern tomato seems to have its origins in the Andes in South America, and may have been domesticated in Vera Cruz, Mexico. Primitive varieties still grow throughout the Americas. All told, botanists call as many as 13 species 'tomatoes', and consider an additional four to be closely related.</p>
+
+        <p><strong class="section-letter">C.</strong> One might assume that one of these known wild species became today's cultivated crop, but that's not the case: the Mother Tomato has never been found. The closest relative is the currant tomato which, based on genetic comparisons, split from today's tomato some 1.4 million years ago. So researchers like Tanksley have to work backward, crossing tomato varieties and species in order to understand how various genes influence shape and size. Once isolated, Tanksley later inserts those genes into other tomato varieties to make his case with a dramatic transformation.</p>
+
+        <p><strong class="section-letter">D.</strong> Tanksley concludes from his analyses that in their effort to make bigger, tastier and faster-growing fruit, our ancestors ultimately exploited just 30 mutations out of the tomato's 35,000 genes. Most of these genes have only small effects on tomato size and shape, but recently Tanksley and his colleagues reported that they found a gene that increases fruit size by 50 percent. It was probably the most important event in domestication. The first written record of tomatoes – from Spain in the 1500s – confirms that this mutation, which enlarges tomatoes by producing compartments known as locules, existed back in the same yellow tomatoes that gave Italians the word pomodoro, or golden apple. Besides size, tomato farmers also selected for shape. To discover those genes, Esther van der Knaap, a Tanksley alumnus now at The Ohio State University, took a gene from one heirloom tomato and inserted it into a wild relative. She observed that, as a result, the tiny fruits became shaped like pears.</p>
+
+        <p><strong class="section-letter">E.</strong> The selection of these traits has, however, affected the heirloom's hardiness. They often suffer from infections that cause the fruit to crack, split and otherwise rot quickly. Wild plants must continuously evolve to fend off such infections, points out Roger Chetelat of the Tomato Genetics Resource Center at the University of California. But in their quest for size, shape and flavor, humans have inadvertently eliminated defensive genes. As a result, most possess only a single disease-resistant gene. Chetelat elaborates that heirlooms' taste may have less to do with their genes than with the productivity of the plant and the growing environment. Any plant that produces only two fruits, as heirlooms sometimes do, is highly likely to produce juicier, sweeter and more flavorful fruit than varieties that produce 100, as commercial types do. In addition, heirlooms are sold ripened on the vine, a certain way to get tastier results than allowing them to mature on the shelf. This means breeders feel confident that getting germ-beating genes back into heirlooms won't harm the desirable aspects of the fruit. Modern breeding has resuscitated grocery store tomatoes with an influx of wild genes; in the past 50 years, as many as 40 disease-resistant genes have been bred back into commercial crops.</p>
+
+        <p><strong class="section-letter">F.</strong> In 1996 a tomato breeder and former Tanksley student named Doug Heath began a favorite project. After 12 years of traditional breeding with the help of molecular markers, he created a new multi-colored tomato less prone to cracking and also endowed with 12 disease-resistant genes. The original heirloom plant, Heath explains, had defective flowers, which is one reason why it produced only two fruits compared with the 30 he gets from his new variety. He claims he is also able to maintain a comparable flavor and sugar profile even on productive plants. The heirloom's defects are, after all, just an accident of a narrow breeding strategy left over from the very beginning of genetic modification.</p>
+    </div>
+
+    <!-- RIGHT: QUIZ SECTION (IELTS tasks) -->
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-chart-line"></i> IELTS READING SCORE</span>
+            <span id="scoreDisplay">0 / 13</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div id="quiz-container">
+            <!-- Questions 14-17: Matching paragraph to info -->
+            <div class="quiz-card">
+                <div class="section-title">📌 Questions 14–17</div>
+                <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+                    Reading Passage has six paragraphs, <strong>A–F</strong>. Which paragraph contains the following information?<br>
+                    Write the correct letter, <strong>A–F</strong>, in boxes 14-17.
+                </div>
+                <table class="matching-table" id="matchingTable">
+                    <thead><tr><th>Question</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>14.</strong> an explanation of research aimed at restoring the health of the heirloom tomato</td>
+                            <td class="radio-cell"><input type="radio" name="q14" value="A"></td><td class="radio-cell"><input type="radio" name="q14" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q14" value="C"></td><td class="radio-cell"><input type="radio" name="q14" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q14" value="E"></td><td class="radio-cell"><input type="radio" name="q14" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-14" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>15.</strong> a reference to a false belief about the heirloom tomato</td>
+                            <td class="radio-cell"><input type="radio" name="q15" value="A"></td><td class="radio-cell"><input type="radio" name="q15" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q15" value="C"></td><td class="radio-cell"><input type="radio" name="q15" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q15" value="E"></td><td class="radio-cell"><input type="radio" name="q15" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-15" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>16.</strong> a description of the flavour of the heirloom tomato</td>
+                            <td class="radio-cell"><input type="radio" name="q16" value="A"></td><td class="radio-cell"><input type="radio" name="q16" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q16" value="C"></td><td class="radio-cell"><input type="radio" name="q16" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q16" value="E"></td><td class="radio-cell"><input type="radio" name="q16" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-16" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>17.</strong> a reference to a single gene that significantly improves the cultivation of tomatoes</td>
+                            <td class="radio-cell"><input type="radio" name="q17" value="A"></td><td class="radio-cell"><input type="radio" name="q17" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q17" value="C"></td><td class="radio-cell"><input type="radio" name="q17" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q17" value="E"></td><td class="radio-cell"><input type="radio" name="q17" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-17" class="explanation-box"></div></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Questions 18-21: Matching people -->
+            <div class="quiz-card">
+                <div class="section-title">👥 Questions 18–21</div>
+                <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+                    Look at the following statements and the list of researchers below.<br>
+                    Match each statement with the correct person, <strong>A, B, C or D</strong>.<br>
+                    Write the correct letter in boxes 18-21.<br><br>
+                    <strong>List of People</strong><br>
+                    A — Steven Tanksley &nbsp;&nbsp; B — Esther van der Knaap &nbsp;&nbsp; C — Roger Chetelat &nbsp;&nbsp; D — Doug Heath<br>
+                    <em>NB You may use any letter more than once.</em>
+                </div>
+                <div id="people-matching">
+                    <div class="people-match-item"><div class="people-statement"><strong>18.</strong> The transplanting of certain genes into tomatoes can change their shape.</div>
+                    <select class="people-select" data-q="18"><option value="">— Select letter —</option><option value="A">A. Steven Tanksley</option><option value="B">B. Esther van der Knaap</option><option value="C">C. Roger Chetelat</option><option value="D">D. Doug Heath</option></select></div>
+                    <div id="exp-18" class="explanation-box"></div>
+
+                    <div class="people-match-item"><div class="people-statement"><strong>19.</strong> The flavour of the heirloom tomato is largely dependent on actual yield and cultivation.</div>
+                    <select class="people-select" data-q="19"><option value="">— Select letter —</option><option value="A">A. Steven Tanksley</option><option value="B">B. Esther van der Knaap</option><option value="C">C. Roger Chetelat</option><option value="D">D. Doug Heath</option></select></div>
+                    <div id="exp-19" class="explanation-box"></div>
+
+                    <div class="people-match-item"><div class="people-statement"><strong>20.</strong> A new type of tomato can be produced that is stronger than the original heirloom tomato yet equally sweet and flavoursome.</div>
+                    <select class="people-select" data-q="20"><option value="">— Select letter —</option><option value="A">A. Steven Tanksley</option><option value="B">B. Esther van der Knaap</option><option value="C">C. Roger Chetelat</option><option value="D">D. Doug Heath</option></select></div>
+                    <div id="exp-20" class="explanation-box"></div>
+
+                    <div class="people-match-item"><div class="people-statement"><strong>21.</strong> The wide variety of heirloom tomatoes is due to only a small number of genes.</div>
+                    <select class="people-select" data-q="21"><option value="">— Select letter —</option><option value="A">A. Steven Tanksley</option><option value="B">B. Esther van der Knaap</option><option value="C">C. Roger Chetelat</option><option value="D">D. Doug Heath</option></select></div>
+                    <div id="exp-21" class="explanation-box"></div>
+                </div>
+            </div>
+
+            <!-- Questions 22-26: Sentence completion (ONE WORD ONLY) -->
+            <div class="quiz-card">
+                <div class="section-title">📝 Questions 22–26</div>
+                <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+                    Complete the sentences below. Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br>
+                    Write your answers in boxes 22-26.
+                </div>
+                <div class="completion-sentence"><strong>22.</strong> There is little information on the origin of the tomato despite the existence of <span class="completion-input"><input type="text" id="inp-22" placeholder="22"></span> data on the growing of other New World crops.</div>
+                <div class="completion-sentence"><strong>23.</strong> Although it is uncertain, the tomato is thought to have first grown in the <span class="completion-input"><input type="text" id="inp-23" placeholder="23"></span>.</div>
+                <div class="completion-sentence"><strong>24.</strong> In regard to genetic similarities, the <span class="completion-input"><input type="text" id="inp-24" placeholder="24"></span> tomato is the nearest to the earliest type of tomato.</div>
+                <div class="completion-sentence"><strong>25.</strong> A genetic <span class="completion-input"><input type="text" id="inp-25" placeholder="25"></span> which is evident in pomodoro produced larger tomatoes.</div>
+                <div class="completion-sentence"><strong>26.</strong> <span class="completion-input"><input type="text" id="inp-26" placeholder="26"></span> are a problem for heirloom tomatoes because they frequently lead to damage and deterioration.</div>
+                <div id="exp-completion" class="explanation-box"></div>
+            </div>
+
+            <button id="submitBtn" class="btn-submit">✅ Check Answers & Show Explanations</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Correct answer mapping
+    const CORRECT = {
+        // paragraph matching 14-17
+        q14: "F", q15: "A", q16: "E", q17: "D",
+        // people matching 18-21
+        q18: "B", q19: "C", q20: "D", q21: "A",
+        // sentence completion 22-26
+        q22: "archaeological", q23: "andes", q24: "currant", q25: "mutation", q26: "infections"
+    };
+
+    let submitted = false;
+
+    function getRadioValue(name) {
+        const radio = document.querySelector(`input[name="${name}"]:checked`);
+        return radio ? radio.value : "";
+    }
+
+    function collectAnswers() {
+        return {
+            q14: getRadioValue("q14"), q15: getRadioValue("q15"), q16: getRadioValue("q16"), q17: getRadioValue("q17"),
+            q18: document.querySelector(`.people-select[data-q="18"]`)?.value || "",
+            q19: document.querySelector(`.people-select[data-q="19"]`)?.value || "",
+            q20: document.querySelector(`.people-select[data-q="20"]`)?.value || "",
+            q21: document.querySelector(`.people-select[data-q="21"]`)?.value || "",
+            q22: document.getElementById("inp-22")?.value.trim().toLowerCase() || "",
+            q23: document.getElementById("inp-23")?.value.trim().toLowerCase() || "",
+            q24: document.getElementById("inp-24")?.value.trim().toLowerCase() || "",
+            q25: document.getElementById("inp-25")?.value.trim().toLowerCase() || "",
+            q26: document.getElementById("inp-26")?.value.trim().toLowerCase() || ""
+        };
+    }
+
+    function getExplanation(qNum, userAns, correctAns, type) {
+        const details = {
+            14: "Paragraph F describes Doug Heath's project: traditional breeding & molecular markers created a new multi-colored tomato with 12 disease-resistant genes, less prone to cracking → research restoring health of heirloom.",
+            15: "Paragraph A: 'The tomato enthusiast might conclude ... heirlooms must have a more diverse and superior set of genes' — but it's a false belief; actual diversity comes from few genes.",
+            16: "Paragraph E: 'produce juicier, sweeter and more flavorful fruit', 'heirlooms are sold ripened on the vine, a certain way to get tastier results' → explicit flavour description.",
+            17: "Paragraph D: 'found a gene that increases fruit size by 50 percent. It was probably the most important event in domestication' → single gene improves cultivation.",
+            18: "Esther van der Knaap (paragraph D): took a gene from heirloom tomato, inserted into wild relative → tiny fruits became shaped like pears.",
+            19: "Roger Chetelat (paragraph E): 'heirlooms' taste may have less to do with their genes than with the productivity ... and growing environment' → yield & cultivation affect flavour.",
+            20: "Doug Heath (paragraph F): new tomato with 12 disease-resistant genes, less cracking, maintains comparable flavor and sugar profile.",
+            21: "Steven Tanksley (paragraph A): 'all that diversity of heirlooms can be accounted for by a handful of genes' — no more than 10 mutant genes.",
+            22: "Paragraph B: 'scientists have uncovered a wealth of archaeological evidence on early farming practices in the New World' → 'archaeological' data exists for other crops.",
+            23: "Paragraph B: 'The modern tomato seems to have its origins in the Andes' → first grown in the Andes.",
+            24: "Paragraph C: 'The closest relative is the currant tomato' → genetically nearest.",
+            25: "Paragraph D: 'this mutation, which enlarges tomatoes ... existed back in the same yellow tomatoes that gave Italians the word pomodoro' → genetic mutation.",
+            26: "Paragraph E: 'They often suffer from infections that cause the fruit to crack, split and otherwise rot quickly' → infections cause damage."
+        };
+        let status = (userAns === correctAns) ? "✅ Correct" : "❌ Incorrect";
+        let userDisplay = (userAns === "") ? "(not answered)" : userAns;
+        if (type === 'completion') {
+            return `<strong>${status}</strong><br>Your answer: "${userDisplay}" | Correct: "${correctAns}"<br><br><strong>📖 Explanation:</strong> ${details[qNum]}`;
+        }
+        if (qNum >= 18 && qNum <= 21) {
+            const nameMap = {A:"Steven Tanksley", B:"Esther van der Knaap", C:"Roger Chetelat", D:"Doug Heath"};
+            let correctName = nameMap[correctAns] || correctAns;
+            return `<strong>${status}</strong><br>Your choice: ${userAns || "none"} (${nameMap[userAns] || ''}) | Correct: ${correctAns} (${correctName})<br><br>${details[qNum]}`;
+        }
+        return `<strong>${status}</strong><br>Your answer: ${userAns || "none"} | Correct: ${correctAns}<br><br>${details[qNum]}`;
+    }
+
+    function evaluateQuiz() {
+        if (submitted) return;
+        const user = collectAnswers();
+        let totalScore = 0;
+
+        // Questions 14-17
+        for (let i = 14; i <= 17; i++) {
+            const q = `q${i}`;
+            const correct = CORRECT[q];
+            const userAns = user[q];
+            const isCorrect = (userAns === correct);
+            if (isCorrect) totalScore++;
+            const expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) {
+                expDiv.innerHTML = getExplanation(i, userAns, correct, 'para');
+                expDiv.classList.add("show");
+            }
+        }
+
+        // People matching 18-21
+        for (let i = 18; i <= 21; i++) {
+            const q = `q${i}`;
+            const correct = CORRECT[q];
+            const userAns = user[q];
+            const isCorrect = (userAns === correct);
+            if (isCorrect) totalScore++;
+            const expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) {
+                expDiv.innerHTML = getExplanation(i, userAns, correct, 'people');
+                expDiv.classList.add("show");
+            }
+        }
+
+        // Completion 22-26
+        let completionHtml = `<strong>📋 Sentence completion answers (22–26)</strong><br>`;
+        let compCorrect = 0;
+        for (let i = 22; i <= 26; i++) {
+            const q = `q${i}`;
+            const correct = CORRECT[q];
+            const userAns = user[q];
+            const ok = (userAns === correct);
+            if (ok) compCorrect++;
+            completionHtml += `<p><strong>${i}.</strong> Your: "${userAns || 'blank'}" → ${ok ? '✓ Correct' : '✗ Wrong (correct: '+correct+')'}</p>`;
+            if (i === 22) completionHtml += `<div class="word-detail"><strong>📖 'archaeological'</strong> — Paragraph B: 'archaeological evidence' for other crops, but blank for tomato.</div>`;
+            if (i === 23) completionHtml += `<div class="word-detail"><strong>📖 'Andes'</strong> — Paragraph B: 'origins in the Andes'.</div>`;
+            if (i === 24) completionHtml += `<div class="word-detail"><strong>📖 'currant'</strong> — Paragraph C: 'closest relative is the currant tomato'.</div>`;
+            if (i === 25) completionHtml += `<div class="word-detail"><strong>📖 'mutation'</strong> — Paragraph D: 'this mutation ... produced larger tomatoes'.</div>`;
+            if (i === 26) completionHtml += `<div class="word-detail"><strong>📖 'infections'</strong> — Paragraph E: 'suffer from infections that cause the fruit to crack'.</div>`;
+        }
+        totalScore += compCorrect;
+        const completionExp = document.getElementById("exp-completion");
+        if (completionExp) {
+            completionExp.innerHTML = completionHtml;
+            completionExp.classList.add("show");
+        }
+
+        document.getElementById("scoreDisplay").innerText = `${totalScore} / 13`;
+        // disable all interactive elements except reset
+        document.querySelectorAll('input[type="radio"], input[type="text"], select, .btn-submit').forEach(el => {
+            if (el.id !== "resetQuizBtn") el.disabled = true;
+        });
+        submitted = true;
+    }
+
+    function resetQuiz() {
+        submitted = false;
+        // clear radio groups 14-17
+        for (let i = 14; i <= 17; i++) {
+            const radios = document.querySelectorAll(`input[name="q${i}"]`);
+            radios.forEach(radio => radio.checked = false);
+            const expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) expDiv.classList.remove("show");
+        }
+        // clear people selects
+        for (let i = 18; i <= 21; i++) {
+            const sel = document.querySelector(`.people-select[data-q="${i}"]`);
+            if (sel) sel.value = "";
+            const expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) expDiv.classList.remove("show");
+        }
+        // clear completion inputs
+        for (let i = 22; i <= 26; i++) {
+            const inp = document.getElementById(`inp-${i}`);
+            if (inp) inp.value = "";
+        }
+        const compExp = document.getElementById("exp-completion");
+        if (compExp) compExp.classList.remove("show");
+        // enable all interactive elements
+        document.querySelectorAll('input[type="radio"], input[type="text"], select').forEach(el => {
+            el.disabled = false;
+        });
+        const submitBtn = document.getElementById("submitBtn");
+        if (submitBtn) submitBtn.disabled = false;
+        document.getElementById("scoreDisplay").innerText = "0 / 13";
+    }
+
+    document.getElementById("submitBtn")?.addEventListener("click", evaluateQuiz);
+    document.getElementById("resetQuizBtn")?.addEventListener("click", resetQuiz);
+</script>
+</body>
+</html>
